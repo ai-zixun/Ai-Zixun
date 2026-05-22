@@ -13,4 +13,5 @@ I think the next decade of software will look almost nothing like the last and I
 
 ---
 
-![Zi-Xun's GitHub stats](https://github-readme-stats.vercel.app/api?username=Ai-Zixun&show_icons=true&hide_border=true&include_all_commits=true)
+![Followers](https://img.shields.io/github/followers/ai-zixun?style=flat&label=followers&cacheSeconds=3600)
+![Stars](https://img.shields.io/github/stars/ai-zixun?style=flat&label=stars&cacheSeconds=3600)
