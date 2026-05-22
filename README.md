@@ -1,16 +1,16 @@
-### Hi there 👋
+### Hi, I'm Zi-Xun 👋
 
-<!--
-**Ai-Zixun/Ai-Zixun** is a ✨ _special_ ✨ repository because its `README.md` (this file) appears on your GitHub profile.
+I write and ship things.
 
-Here are some ideas to get you started:
+I think the next decade of software will look almost nothing like the last and I'm spending mine finding out what that means.
 
-- 🔭 I’m currently working on ...
-- 🌱 I’m currently learning ...
-- 👯 I’m looking to collaborate on ...
-- 🤔 I’m looking for help with ...
-- 💬 Ask me about ...
-- 📫 How to reach me: ...
-- 😄 Pronouns: ...
-- ⚡ Fun fact: ...
--->
+- 🔭 Working on agent-era software and small studios
+- 🌱 Currently reading *Freedom of Money - CZ*, *L'Homme révolté - Albert Camus*
+- 🏙️ Bouncing between Austin · Hong Kong · Shanghai
+- 🏋️ Powerlifting 4×/week, Hyrox training on weekends
+- 💬 Ask me about AI agents, long waves, or how to build less but ship more
+- 📫 Reach me at ai-zixun.com
+
+---
+
+![Zi-Xun's GitHub stats](https://github-readme-stats.vercel.app/api?username=Ai-Zixun&show_icons=true&hide_border=true&include_all_commits=true)
